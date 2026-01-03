@@ -1,0 +1,2 @@
+# NEXTGENAI_HYPER_HACKERZ
+Github Repo for NEXTGEN AI Hackathon
